@@ -1,0 +1,38 @@
+{
+  "pair": "BTC-USD",
+  "down": {
+    "30000": "Cenário de estresse extremo",
+    "32000": "Região estratégica de acompanhamento",
+    "32500": "Cenário pessimista",
+    "35000": "Região de interesse elevada",
+    "37500": "Queda significativa",
+    "40000": "Possível oportunidade de compra",
+    "42500": "Aproximação da primeira região de interesse"
+  },
+  "up": {
+    "47000": "Possível recuperação inicial",
+    "50000": "Recuperação de nível psicológico",
+    "52000": "Teste de resistência",
+    "58000": "Recuperação mais expressiva"
+  },
+  "profit": {},
+  "hour": [
+    -3
+  ],
+  "day": [
+    -5,
+    -10,
+    5,
+    10
+  ],
+  "reset_pct": 2,
+  "cooldown_minutes": 60,
+  "failure_minutes": 30,
+  "daily_hour": null,
+  "before_minutes": 30,
+  "after_minutes": 60,
+  "events": {
+    "Fed • decisão de juros": "2026-12-09T16:00:00-03:00",
+    "Fed • coletiva": "2026-12-09T16:30:00-03:00"
+  }
+}

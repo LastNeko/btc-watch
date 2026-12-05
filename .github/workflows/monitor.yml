@@ -17,6 +17,15 @@ jobs:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
         with:
           ref: main
-      - run: |
-          curl -fsS --max-time 15 https://api.exchange.coinbase.com/products/BTC-USD/ticker
-          python -c "import smtplib,ssl; print(smtplib.SMTP_SSL('smtp.gmail.com',465,timeout=15,context=ssl.create_default_context()).noop()[0])"
+      - name: Recuperar estado
+        run: |
+          git config user.name github-actions[bot]
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git fetch --depth=1 origin estado
+          git worktree add --detach history FETCH_HEAD
+      - name: Consultar e notificar
+        env:
+          GMAIL_USER: ${{ secrets.GMAIL_USER }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          EMAIL_TO: ${{ secrets.EMAIL_TO }}
+        run: python3 main.py
