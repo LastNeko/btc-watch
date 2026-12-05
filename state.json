@@ -2,7 +2,8 @@
   "version": 1,
   "pending": [
     "Monitor iniciado • condições já atingidas",
-    "Queda superior a 5% em 24 h (-5.87%) • Coinbase • 05/12/2026 19:47:25"
+    "Queda superior a 5% em 24 h (-5.87%) • Coinbase • 05/12/2026 19:47:25",
+    "Baixa • US$ 42.500,00 • Aproximação da primeira região de interesse • Coinbase • minuto 05/12/2026 20:27:00"
   ],
   "flags": {
     "down:30000.0": {
@@ -24,7 +25,8 @@
       "armed": true
     },
     "down:42500.0": {
-      "armed": true
+      "armed": false,
+      "queued": 1796514753
     },
     "up:47000.0": {
       "armed": true
@@ -59,16 +61,16 @@
     "Fed • decisão de juros2026-12-09T16:00:00-03:00": {},
     "Fed • coletiva2026-12-09T16:30:00-03:00": {}
   },
-  "count": 1,
+  "count": 2,
   "date": "2026-12-05",
   "last": {
-    "t": 1796510987,
-    "p": 43256.73,
+    "t": 1796514753,
+    "p": 42925.87,
     "lo": 40810.66,
-    "hi": 46111.15,
+    "hi": 45871.34,
     "source": "Coinbase",
-    "hour": -0.82964588,
-    "day": -5.83605876
+    "hour": -0.85815717,
+    "day": -5.5102322
   },
-  "brasilia": "05/12/2026 19:49:47"
+  "brasilia": "05/12/2026 20:52:33"
 }
