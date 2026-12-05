@@ -84,6 +84,8 @@ No projeto publicado, main e estado já estão preparadas. Após cadastrar os Se
 
 Para uma instalação nova, publique os arquivos de main somente com autorização. Antes de habilitar Actions, crie uma branch estado a partir de main pela interface do GitHub e adicione nela state.json com `{"version":1,"pending":[]}`. A cópia do código nessa branch fica inativa. Permita que o token do workflow grave conteúdo em estado. O agendamento roda apenas na branch padrão main. Não mescle estado em main.
 
+Se houver atrasos frequentes, veja [AGENDADOR.md](AGENDADOR.md) e o arquivo opcional agendador.gs.
+
 ## 9 · Conferir com o PC desligado
 
 Anote o horário, desligue o computador e pelo celular abra Actions. Procure execuções **schedule** posteriores, distintas de **workflow_dispatch** manual. Confira se [brasilia em state.json](https://github.com/LastNeko/btc-watch/blob/estado/state.json) avançou. O campo last.t é o horário Unix do negócio validado. Para conferir entrega sem depender de um cruzamento, ative o resumo diário.
@@ -110,3 +112,4 @@ Edite config.json na branch main pelo lápis e confirme em **Commit changes**. A
 ## 12 · Evoluções possíveis
 
 Separar novos canais de envio para Telegram e Discord, ampliar pares e moedas, acrescentar painel, RSI, médias, volume, sentimento, ETFs, liquidações, mercados de previsão, notícias e simulação de compras fracionadas. Nenhum desses recursos está ativo.
+
