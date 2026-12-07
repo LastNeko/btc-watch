@@ -5,7 +5,8 @@
     "Queda superior a 5% em 24 h (-5.87%) • Coinbase • 05/12/2026 19:47:25",
     "Baixa • US$ 42.500,00 • Aproximação da primeira região de interesse • Coinbase • minuto 05/12/2026 20:27:00",
     "Recuperação • US$ 47.000,00 • Possível recuperação inicial • Coinbase • minuto 06/12/2026 09:32:00",
-    "Alta superior a 5% em 24 h (+9.71%) • Coinbase • 06/12/2026 10:35:37"
+    "Alta superior a 5% em 24 h (+9.71%) • Coinbase • 06/12/2026 10:35:37",
+    "Recuperação • US$ 47.000,00 • Possível recuperação inicial • Coinbase • minuto 06/12/2026 23:00:00"
   ],
   "flags": {
     "down:30000.0": {
@@ -31,8 +32,8 @@
       "queued": 1796514753
     },
     "up:47000.0": {
-      "armed": true,
-      "queued": 1796564137
+      "armed": false,
+      "queued": 1796611887
     },
     "up:50000.0": {
       "armed": true
@@ -65,16 +66,16 @@
     "Fed • decisão de juros2026-12-09T16:00:00-03:00": {},
     "Fed • coletiva2026-12-09T16:30:00-03:00": {}
   },
-  "count": 2,
+  "count": 3,
   "date": "2026-12-06",
   "last": {
-    "t": 1796592575,
-    "p": 46604.1,
-    "lo": 42481.53,
-    "hi": 47267.54,
+    "t": 1796611887,
+    "p": 47096.69,
+    "lo": 43370.56,
+    "hi": 47400.0,
     "source": "Coinbase",
-    "hour": -0.08234977,
-    "day": 6.88369027
+    "hour": 1.91576146,
+    "day": 7.78475771
   },
-  "brasilia": "06/12/2026 18:29:35"
+  "brasilia": "06/12/2026 23:51:27"
 }
