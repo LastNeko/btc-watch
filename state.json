@@ -6,7 +6,10 @@
     "Baixa • US$ 42.500,00 • Aproximação da primeira região de interesse • Coinbase • minuto 05/12/2026 20:27:00",
     "Recuperação • US$ 47.000,00 • Possível recuperação inicial • Coinbase • minuto 06/12/2026 09:32:00",
     "Alta superior a 5% em 24 h (+9.71%) • Coinbase • 06/12/2026 10:35:37",
-    "Recuperação • US$ 47.000,00 • Possível recuperação inicial • Coinbase • minuto 06/12/2026 23:00:00"
+    "Recuperação • US$ 47.000,00 • Possível recuperação inicial • Coinbase • minuto 06/12/2026 23:00:00",
+    "Recuperação • US$ 50.000,00 • Recuperação de nível psicológico • Coinbase • minuto 09/12/2026 21:22:00",
+    "Após Fed • decisão de juros • sem amostra anterior comparável. A variação não demonstra causalidade.",
+    "Após Fed • coletiva • sem amostra anterior comparável. A variação não demonstra causalidade."
   ],
   "flags": {
     "down:30000.0": {
@@ -36,7 +39,8 @@
       "queued": 1796611887
     },
     "up:50000.0": {
-      "armed": true
+      "armed": true,
+      "queued": 1796869365
     },
     "up:52000.0": {
       "armed": true
@@ -63,19 +67,23 @@
     }
   },
   "events": {
-    "Fed • decisão de juros2026-12-09T16:00:00-03:00": {},
-    "Fed • coletiva2026-12-09T16:30:00-03:00": {}
+    "Fed • decisão de juros2026-12-09T16:00:00-03:00": {
+      "done": true
+    },
+    "Fed • coletiva2026-12-09T16:30:00-03:00": {
+      "done": true
+    }
   },
-  "count": 0,
+  "count": 1,
   "date": "2026-12-09",
   "last": {
-    "t": 1796817089,
-    "p": 48601.39,
-    "lo": 46159.55,
-    "hi": 49200.0,
+    "t": 1796869365,
+    "p": 48897.57,
+    "lo": 46801.84,
+    "hi": 51081.43,
     "source": "Coinbase",
-    "hour": 0.09201612,
-    "day": 1.56709788
+    "hour": -1.48457432,
+    "day": 4.05139671
   },
-  "brasilia": "09/12/2026 08:51:29"
+  "brasilia": "09/12/2026 23:22:45"
 }
