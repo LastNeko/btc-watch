@@ -11,7 +11,8 @@
     "Após Fed • decisão de juros • sem amostra anterior comparável. A variação não demonstra causalidade.",
     "Após Fed • coletiva • sem amostra anterior comparável. A variação não demonstra causalidade.",
     "Queda superior a 5% em 24 h (-6.28%) • Coinbase • 10/12/2026 14:07:44",
-    "Queda superior a 5% em 24 h (-6.44%) • Coinbase • 15/12/2026 04:38:45"
+    "Queda superior a 5% em 24 h (-6.44%) • Coinbase • 15/12/2026 04:38:45",
+    "Alta superior a 5% em 24 h (+6.20%) • Coinbase • 17/12/2026 12:44:14"
   ],
   "flags": {
     "down:30000.0": {
@@ -61,8 +62,8 @@
       "armed": true
     },
     "day:5.0": {
-      "armed": true,
-      "queued": 1796564137
+      "armed": false,
+      "queued": 1797522254
     },
     "day:10.0": {
       "armed": true
@@ -76,16 +77,16 @@
       "done": true
     }
   },
-  "count": 0,
+  "count": 1,
   "date": "2026-12-17",
   "last": {
-    "t": 1797497726,
-    "p": 45056.49,
+    "t": 1797522254,
+    "p": 45446.68,
     "lo": 42450.0,
-    "hi": 45332.43,
+    "hi": 46250.0,
     "source": "Coinbase",
-    "hour": -0.33101705,
-    "day": 1.94931597
+    "hour": 0.38846215,
+    "day": 6.19921577
   },
-  "brasilia": "17/12/2026 05:55:26"
+  "brasilia": "17/12/2026 12:44:14"
 }
