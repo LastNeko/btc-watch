@@ -17,7 +17,8 @@
     "Alta superior a 5% em 24 h (+5.39%) • Coinbase • 18/12/2026 23:43:36",
     "Recuperação • US$ 47.000,00 • Possível recuperação inicial • Coinbase • minuto 22/12/2026 17:51:00",
     "Alta superior a 5% em 24 h (+6.48%) • Coinbase • 22/12/2026 18:27:30",
-    "Alta superior a 5% em 24 h (+5.58%) • Coinbase • 24/12/2026 12:05:52"
+    "Alta superior a 5% em 24 h (+5.58%) • Coinbase • 24/12/2026 12:05:52",
+    "Alta superior a 5% em 24 h (+5.11%) • Coinbase • 24/12/2026 21:49:56"
   ],
   "flags": {
     "down:30000.0": {
@@ -67,8 +68,8 @@
       "armed": true
     },
     "day:5.0": {
-      "armed": true,
-      "queued": 1798124752
+      "armed": false,
+      "queued": 1798159796
     },
     "day:10.0": {
       "armed": true
@@ -82,16 +83,16 @@
       "done": true
     }
   },
-  "count": 1,
+  "count": 2,
   "date": "2026-12-24",
   "last": {
-    "t": 1798144711,
-    "p": 48352.51,
-    "lo": 46770.01,
+    "t": 1798159796,
+    "p": 49366.28,
+    "lo": 46850.0,
     "hi": 49926.29,
     "source": "Coinbase",
-    "hour": -0.29912833,
-    "day": 2.57084127
+    "hour": 0.22696408,
+    "day": 5.11208578
   },
-  "brasilia": "24/12/2026 17:38:31"
+  "brasilia": "24/12/2026 21:49:56"
 }
