@@ -22,7 +22,8 @@
     "Recuperação • US$ 50.000,00 • Recuperação de nível psicológico • Coinbase • minuto 25/12/2026 09:56:00",
     "Recuperação • US$ 50.000,00 • Recuperação de nível psicológico • Coinbase • minuto 27/12/2026 11:39:00",
     "Recuperação • US$ 50.000,00 • Recuperação de nível psicológico • Coinbase • minuto 30/12/2026 21:56:00",
-    "Alta superior a 5% em 24 h (+5.78%) • Coinbase • 30/12/2026 23:56:11"
+    "Alta superior a 5% em 24 h (+5.78%) • Coinbase • 30/12/2026 23:56:11",
+    "Queda superior a 5% em 24 h (-5.07%) • Coinbase • 02/01/2027 05:32:58"
   ],
   "flags": {
     "down:30000.0": {
@@ -65,8 +66,8 @@
       "armed": true
     },
     "day:-5.0": {
-      "armed": true,
-      "queued": 1797320325
+      "armed": false,
+      "queued": 1798878778
     },
     "day:-10.0": {
       "armed": true
@@ -87,16 +88,16 @@
       "done": true
     }
   },
-  "count": 0,
-  "date": "2027-01-01",
+  "count": 1,
+  "date": "2027-01-02",
   "last": {
-    "t": 1798853965,
-    "p": 47205.15,
+    "t": 1798878778,
+    "p": 46827.77,
     "lo": 46346.14,
     "hi": 49596.25,
     "source": "Coinbase",
-    "hour": 1.21650249,
-    "day": -3.89406454
+    "hour": -0.08489881,
+    "day": -5.07475896
   },
-  "brasilia": "01/01/2027 22:39:25"
+  "brasilia": "02/01/2027 05:32:58"
 }
